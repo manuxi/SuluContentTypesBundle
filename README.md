@@ -14,6 +14,10 @@ Custom Content Types for Sulu CMS 2.6+
 
 This bundle provides three custom content types for Sulu CMS:
 
+## Note
+
+Abandoned in favor of SuluAdminExtrasbundle.
+
 ### 1. 🔢 NumberWithDefault
 Number input field with default value support. Extends the standard `number` type with a `default_value` parameter.
 
